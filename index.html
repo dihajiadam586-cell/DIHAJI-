@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن دعاء - قصتي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Crimson+Pro:wght@400;600;700&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #16213e;
+            --accent: #e94560;
+            --accent-light: #ff6b81;
+            --gold: #ffd700;
+            --success: #2ecc71;
+            --light: #f8f9fa;
+            --text-light: #dfe6e9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', 'Outfit', sans-serif;
+            background: var(--primary);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(233, 69, 96, 0.2);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .back-btn {
+            padding: 0.8rem 2rem;
+            background: transparent;
+            border: 2px solid var(--accent);
+            color: var(--accent);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: var(--accent);
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero-about {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10rem 2rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(233, 69, 96, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(240, 147, 251, 0.15) 0%, transparent 50%);
+        }
+
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+
+        .float-icon {
+            position: absolute;
+            font-size: 2.5rem;
+            opacity: 0.08;
+            animation: float 15s infinite ease-in-out;
+        }
+
+        .float-icon:nth-child(1) { top: 15%; left: 10%; animation-delay: 0s; }
+        .float-icon:nth-child(2) { top: 45%; right: 15%; animation-delay: -3s; }
+        .float-icon:nth-child(3) { bottom: 20%; left: 20%; animation-delay: -6s; }
+        .float-icon:nth-child(4) { top: 30%; right: 25%; animation-delay: -9s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 0.6rem 1.8rem;
+            background: rgba(233, 69, 96, 0.2);
+            border: 2px solid var(--accent);
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(3rem, 7vw, 5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-content h1 .gradient-text {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            font-weight: 300;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Story Section */
+        .story-section {
+            padding: 6rem 2rem;
+            background: var(--secondary);
+        }
+
+        .story-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .story-intro {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .story-intro h2 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--light), var(--accent-light));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .story-intro p {
+            font-size: 1.3rem;
+            opacity: 0.85;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent), var(--accent-light));
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-content {
+            width: 45%;
+            padding: 2.5rem;
+            background: linear-gradient(135deg, rgba(22, 33, 62, 0.8), rgba(26, 26, 46, 0.8));
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            border-radius: 20px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 15px 40px rgba(233, 69, 96, 0.3);
+        }
+
+        .timeline-icon {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            z-index: 10;
+            border: 4px solid var(--primary);
+        }
+
+        .timeline-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--accent-light);
+        }
+
+        .timeline-content .date {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            background: rgba(233, 69, 96, 0.2);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        /* Mission Section */
+        .mission-section {
+            padding: 6rem 2rem;
+            background: var(--primary);
+        }
+
+        .mission-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .mission-image {
+            position: relative;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .mission-image-bg {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(233, 69, 96, 0.3), rgba(240, 147, 251, 0.3));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+            position: relative;
+        }
+
+        .mission-image-bg::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+        }
+
+        .mission-content h2 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+
+        .mission-content p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight-text {
+            color: var(--accent-light);
+            font-weight: 600;
+        }
+
+        /* Values Section */
+        .values-section {
+            padding: 6rem 2rem;
+            background: var(--secondary);
+        }
+
+        .values-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .values-header h2 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .values-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .value-card {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            border-radius: 20px;
+            padding: 3rem 2.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .value-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s ease;
+        }
+
+        .value-card:hover::before {
+            left: 100%;
+        }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 20px 60px rgba(233, 69, 96, 0.3);
+        }
+
+        .value-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .value-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--accent-light);
+        }
+
+        .value-card p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            opacity: 0.85;
+        }
+
+        /* Impact Section */
+        .impact-section {
+            padding: 6rem 2rem;
+            background: var(--primary);
+            text-align: center;
+        }
+
+        .impact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .impact-container h2 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .impact-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.85;
+            margin-bottom: 4rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .stat-card {
+            padding: 2.5rem;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            border-radius: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: scale(1.05);
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            font-weight: 600;
+            opacity: 0.95;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 5rem 2rem;
+            background: var(--secondary);
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-content h2 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-content p {
+            font-size: 1.3rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+
+        .btn-primary {
+            padding: 1.3rem 3.5rem;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(233, 69, 96, 0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item {
+                flex-direction: column !important;
+            }
+
+            .timeline-content {
+                width: 100%;
+                margin-left: 60px;
+            }
+
+            .timeline-icon {
+                left: 30px;
+            }
+
+            .mission-container {
+                grid-template-columns: 1fr;
+            }
+
+            .mission-image {
+                height: 350px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .summary-tabs {
+                flex-direction: column;
+            }
+
+            .summary-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .exercises-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Lessons Summary Section */
+        .lessons-summary-section {
+            padding: 6rem 2rem;
+            background: var(--primary);
+        }
+
+        .lessons-summary-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header-center {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header-center h2 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-header-center p {
+            font-size: 1.2rem;
+            opacity: 0.85;
+        }
+
+        .summary-tabs {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .summary-tab {
+            padding: 1rem 2.5rem;
+            background: transparent;
+            border: 2px solid rgba(233, 69, 96, 0.3);
+            color: var(--text-light);
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .summary-tab.active {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-color: var(--accent);
+            color: white;
+        }
+
+        .summary-tab:hover {
+            border-color: var(--accent);
+        }
+
+        .summary-content {
+            display: none;
+        }
+
+        .summary-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .summary-card {
+            background: linear-gradient(135deg, rgba(22, 33, 62, 0.8), rgba(26, 26, 46, 0.8));
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            border-radius: 20px;
+            padding: 2.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .summary-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 15px 40px rgba(233, 69, 96, 0.3);
+        }
+
+        .summary-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .summary-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent-light);
+        }
+
+        .summary-points {
+            margin-top: 1rem;
+        }
+
+        .point {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: rgba(233, 69, 96, 0.05);
+            border-radius: 10px;
+        }
+
+        .point strong {
+            color: var(--accent-light);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .point ul {
+            list-style: none;
+            margin-top: 0.5rem;
+        }
+
+        .point ul li {
+            padding: 0.4rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .point ul li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        .highlight-german {
+            color: var(--accent-light);
+            font-weight: 700;
+        }
+
+        /* Exercises Section */
+        .exercises-section {
+            padding: 6rem 2rem;
+            background: var(--secondary);
+        }
+
+        .exercises-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .exercises-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .exercise-block {
+            background: linear-gradient(135deg, rgba(22, 33, 62, 0.9), rgba(26, 26, 46, 0.9));
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .exercise-block:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(233, 69, 96, 0.3);
+        }
+
+        .exercise-header-block {
+            padding: 1.5rem 2rem;
+            background: linear-gradient(135deg, rgba(233, 69, 96, 0.2), rgba(240, 147, 251, 0.2));
+            border-bottom: 1px solid rgba(233, 69, 96, 0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .exercise-header-block h3 {
+            font-size: 1.4rem;
+            color: var(--accent-light);
+        }
+
+        .difficulty {
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .difficulty.easy {
+            background: rgba(46, 204, 113, 0.2);
+            color: var(--success);
+            border: 1px solid var(--success);
+        }
+
+        .difficulty.medium {
+            background: rgba(243, 156, 18, 0.2);
+            color: var(--warning);
+            border: 1px solid var(--warning);
+        }
+
+        .difficulty.hard {
+            background: rgba(233, 69, 96, 0.2);
+            color: var(--accent);
+            border: 1px solid var(--accent);
+        }
+
+        .exercise-body {
+            padding: 2rem;
+        }
+
+        .exercise-instruction {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--accent-light);
+        }
+
+        .exercise-question {
+            margin-bottom: 1.5rem;
+            padding: 1.2rem;
+            background: rgba(233, 69, 96, 0.05);
+            border-radius: 10px;
+            border-left: 3px solid var(--accent);
+        }
+
+        .exercise-question p {
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .exercise-input, .exercise-select {
+            width: calc(100% - 60px);
+            padding: 0.8rem 1rem;
+            font-size: 1rem;
+            background: rgba(22, 33, 62, 0.8);
+            border: 2px solid rgba(233, 69, 96, 0.3);
+            border-radius: 10px;
+            color: var(--text-light);
+            font-family: 'Outfit', sans-serif;
+            margin-right: 0.5rem;
+        }
+
+        .exercise-input:focus, .exercise-select:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .check-btn {
+            padding: 0.8rem 1.2rem;
+            background: linear-gradient(135deg, var(--success), #27ae60);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .check-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+        }
+
+        .mini-feedback {
+            margin-top: 0.8rem;
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            font-weight: 600;
+            display: none;
+        }
+
+        .mini-feedback.show {
+            display: block;
+            animation: slideIn 0.3s ease;
+        }
+
+        .mini-feedback.correct {
+            background: rgba(46, 204, 113, 0.2);
+            border-left: 3px solid var(--success);
+            color: var(--success);
+        }
+
+        .mini-feedback.incorrect {
+            background: rgba(231, 76, 60, 0.2);
+            border-left: 3px solid #e74c3c;
+            color: #e74c3c;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">دعاء</div>
+            <a href="#" class="back-btn" onclick="window.history.back(); return false;">→ رجوع</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-about">
+        <div class="hero-bg"></div>
+        <div class="floating-elements">
+            <div class="float-icon">🇩🇪</div>
+            <div class="float-icon">💭</div>
+            <div class="float-icon">✨</div>
+            <div class="float-icon">🎓</div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-badge">✨ قصتي، إلهامكم</span>
+            <h1>
+                قصة <span class="gradient-text">دعاء</span>
+            </h1>
+            <p class="hero-subtitle">
+                من حلم الهجرة إلى حقيقة حياة مزدهرة في ألمانيا
+            </p>
+        </div>
+    </section>
+
+    <!-- Story Introduction -->
+    <section class="story-section">
+        <div class="story-container">
+            <div class="story-intro">
+                <h2>حلم أصبح حقيقة</h2>
+                <p>
+                    اسمي دعاء. قبل بضع سنوات، كان لدي حلم: الهجرة إلى ألمانيا وأن أصبح ممرضة متعددة التخصصات. 
+                    كان هذا الحلم يبدو بعيدًا، شبه مستحيل. لكن اليوم، وبفضل عزيمتي وتعلّم اللغة الألمانية، 
+                    أعيش هذه الحقيقة التي طالما تمنيتها. والآن أريد أن أشارككم هذه التجربة.
+                </p>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <!-- Phase 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">💭</div>
+                    <div class="timeline-content">
+                        <span class="date">البداية</span>
+                        <h3>الحلم</h3>
+                        <p>
+                            بدأ كل شيء بحلم بسيط: السفر إلى ألمانيا لأصبح ممرضة متعددة التخصصات. 
+                            كنت أعلم أن الطريق سيكون صعباً، لكنني كنت مصممة. الخطوة الأولى كانت واضحة: 
+                            تعلم اللغة الألمانية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">📚</div>
+                    <div class="timeline-content">
+                        <span class="date">التعلم</span>
+                        <h3>تحدي اللغة</h3>
+                        <p>
+                            الألمانية ليست لغة سهلة. التصريفات، الأجناس، القواعد... كل شيء كان جديداً. 
+                            لكنني فهمت أنه بدون إتقان هذه اللغة، سيبقى حلمي بعيد المنال. 
+                            لذلك درست، تدربت، وثابرت، يوماً بعد يوم.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">💪</div>
+                    <div class="timeline-content">
+                        <span class="date">المثابرة</span>
+                        <h3>العقبات</h3>
+                        <p>
+                            كانت هناك لحظات من الشك والتعب، حيث كنت أرغب في الاستسلام. 
+                            لكن في كل مرة، كنت أتذكر هدفي: تلك الحياة التي أردت بناءها في ألمانيا. 
+                            هذه الرؤية أعطتني القوة للاستمرار.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">🎓</div>
+                    <div class="timeline-content">
+                        <span class="date">الشهادة</span>
+                        <h3>النجاح</h3>
+                        <p>
+                            بعد أشهر من الجهد المكثف، حصلت على شهادة B2 في اللغة الألمانية. 
+                            كان هذا المفتاح الذي سيفتح لي أبواب مستقبلي. كنت مستعدة للخطوة التالية: 
+                            التدريب كممرضة متعددة التخصصات.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Phase 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">✈️</div>
+                    <div class="timeline-content">
+                        <span class="date">القفزة الكبرى</span>
+                        <h3>الهجرة</h3>
+                        <p>
+                            اليوم الذي ركبت فيه الطائرة إلى ألمانيا لا يزال محفوراً في ذاكرتي. 
+                            كنت خائفة ومتحمسة في نفس الوقت. لكنني كنت واثقة من نفسي، 
+                            لأنني كنت أتحدث اللغة وكانت لدي خطة واضحة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Phase 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">🏥</div>
+                    <div class="timeline-content">
+                        <span class="date">التدريب</span>
+                        <h3>أن أصبح ممرضة</h3>
+                        <p>
+                            كان التدريب صعباً، لكن إتقاني للغة الألمانية أحدث كل الفرق. 
+                            استطعت فهم الدروس، التواصل مع المرضى، والتعاون مع الفريق. 
+                            حلمي كان يتحقق.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Phase 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">🌟</div>
+                    <div class="timeline-content">
+                        <span class="date">اليوم</span>
+                        <h3>تحقق الحلم</h3>
+                        <p>
+                            اليوم، أنا ممرضة متعددة التخصصات في ألمانيا. أعيش الحياة التي تخيلتها. 
+                            والآن، أريد مساعدة الآخرين الذين لديهم نفس الحلم على تحقيقه. 
+                            لهذا السبب أنشأت هذه المنصة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="mission-container">
+            <div class="mission-image">
+                <div class="mission-image-bg">
+                    🎯
+                </div>
+            </div>
+            <div class="mission-content">
+                <h2>مهمتي اليوم</h2>
+                <p>
+                    بعد أن عشت هذه التجربة التحويلية، فهمت شيئاً أساسياً: 
+                    <span class="highlight-text">تعلم اللغة الألمانية ليس مجرد مسألة قواعد ومفردات</span>. 
+                    إنه المفتاح الذي يفتح أبواب أحلامك.
+                </p>
+                <p>
+                    لهذا السبب أنشأت "دعاء". أريد أن أشارككم ليس فقط اللغة الألمانية، 
+                    بل أيضاً <span class="highlight-text">المنهجية، الدافع والدعم</span> 
+                    الذي مكنني من النجاح.
+                </p>
+                <p>
+                    سواء كنت تريد الهجرة، الدراسة، العمل في ألمانيا، أو مجرد اكتشاف لغة جديدة، 
+                    أنا هنا لمرافقتك في كل خطوة من رحلتك.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="values-header">
+            <h2>القيم التي توجهني</h2>
+        </div>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">💪</div>
+                <h3>المثابرة</h3>
+                <p>
+                    تعلمت أن النجاح ليس مسألة موهبة، بل مسألة عزيمة. 
+                    كل عقبة يمكن التغلب عليها بالمثابرة.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">🤝</div>
+                <h3>التعاطف</h3>
+                <p>
+                    أفهم تحديات تعلم لغة أجنبية لأنني عشتها. 
+                    نهجي يعتمد على الاستماع والدعم.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">🎯</div>
+                <h3>الفعالية</h3>
+                <p>
+                    الوقت ثمين. أعلمك الطرق التي تعمل حقاً، 
+                    تلك التي مكنتني من تحقيق أهدافي بسرعة.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">✨</div>
+                <h3>التميز</h3>
+                <p>
+                    أؤمن بالجودة وليس الكمية. كل درس، كل تمرين 
+                    مصمم لتعظيم تعلمك.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">🌍</div>
+                <h3>الانفتاح</h3>
+                <p>
+                    تعلم لغة يعني الانفتاح على العالم. أريد أن أنقل لك ليس فقط 
+                    اللغة، بل أيضاً الثقافة والفرص التي تقدمها.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">💖</div>
+                <h3>الشغف</h3>
+                <p>
+                    تعليم الألمانية ليس مجرد عمل بالنسبة لي، إنه شغف. 
+                    أريدك أن تشعر بنفس الشغف في تعلمك.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="impact-container">
+            <h2>تأثير دعاء</h2>
+            <p class="impact-subtitle">
+                معاً، نحوّل الأحلام إلى حقيقة
+            </p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">طالب تمت مرافقته</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">85%</div>
+                    <div class="stat-label">معدل النجاح</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">هاجروا بنجاح</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4.9/5</div>
+                    <div class="stat-label">معدل الرضا</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lessons Summary Section -->
+    <section class="lessons-summary-section">
+        <div class="lessons-summary-container">
+            <div class="section-header-center">
+                <h2>📚 ملخصات الدروس</h2>
+                <p>النقاط الأساسية التي يجب تذكرها لكل مستوى</p>
+            </div>
+
+            <div class="summary-tabs">
+                <button class="summary-tab active" onclick="showSummary('a1')">المستوى A1</button>
+                <button class="summary-tab" onclick="showSummary('a2')">المستوى A2</button>
+                <button class="summary-tab" onclick="showSummary('b1')">المستوى B1</button>
+            </div>
+
+            <!-- A1 Summary -->
+            <div id="summary-a1" class="summary-content active">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-icon">🤝</div>
+                        <h3>الدرس 1: التحيات</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>المفردات الأساسية:</strong>
+                                <ul>
+                                    <li>Guten Morgen (صباح الخير)</li>
+                                    <li>Guten Tag (مرحباً / نهارك سعيد)</li>
+                                    <li>Guten Abend (مساء الخير)</li>
+                                    <li>Tschüss (وداعاً)</li>
+                                    <li>Wie geht's? (كيف حالك؟)</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>نقطة نحوية:</strong> التحيات تتغير حسب وقت اليوم.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">👋</div>
+                        <h3>الدرس 2: التعريف بالنفس</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>تعبيرات أساسية:</strong>
+                                <ul>
+                                    <li>Ich heiße... (اسمي...)</li>
+                                    <li>Ich bin... Jahre alt (عمري... سنة)</li>
+                                    <li>Ich komme aus... (أنا من...)</li>
+                                    <li>Ich wohne in... (أسكن في...)</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>نصيحة:</strong> الفعل "heißen" (يُدعى) غير منتظم: ich heiße, du heißt, er/sie heißt
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">🔢</div>
+                        <h3>الدرس 3: الأرقام</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>الأرقام الأساسية (1-20):</strong>
+                                <ul>
+                                    <li>1-10: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn</li>
+                                    <li>11-19: تتكون بإضافة -zehn (elf, zwölf, dreizehn...)</li>
+                                    <li>20: zwanzig</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>قاعدة:</strong> العشرات تتكون بإضافة -zig (dreißig = 30, vierzig = 40)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">📘</div>
+                        <h3>الدرس 4: أدوات التعريف</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>أدوات التعريف المحددة:</strong>
+                                <ul>
+                                    <li><span class="highlight-german">der</span> (مذكر) - der Mann</li>
+                                    <li><span class="highlight-german">die</span> (مؤنث) - die Frau</li>
+                                    <li><span class="highlight-german">das</span> (محايد) - das Kind</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>أدوات التعريف غير المحددة:</strong> ein (م/محايد), eine (مؤنث)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">👨‍👩‍👧</div>
+                        <h3>الدرس 5: العائلة</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>أفراد العائلة:</strong>
+                                <ul>
+                                    <li>der Vater (الأب), die Mutter (الأم)</li>
+                                    <li>der Bruder (الأخ), die Schwester (الأخت)</li>
+                                    <li>die Großeltern (الأجداد)</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>ملاحظة:</strong> في الألمانية، جميع الأسماء تبدأ بحرف كبير!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- A2 Summary -->
+            <div id="summary-a2" class="summary-content">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-icon">🗣️</div>
+                        <h3>الأفعال في الحاضر</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>التصريف المنتظم:</strong>
+                                <ul>
+                                    <li>ich -e, du -st, er/sie/es -t</li>
+                                    <li>wir -en, ihr -t, sie/Sie -en</li>
+                                    <li>مثال: spielen → ich spiele, du spielst...</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">🎯</div>
+                        <h3>الحالات (Nominativ/Akkusativ)</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Nominativ (الفاعل):</strong> der/die/das
+                            </div>
+                            <div class="point">
+                                <strong>Akkusativ (المفعول به):</strong> den/die/das (فقط المذكر يتغير!)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">📅</div>
+                        <h3>التعبير عن الوقت</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>الأيام:</strong> Montag, Dienstag, Mittwoch...
+                            </div>
+                            <div class="point">
+                                <strong>الساعة:</strong> Wie spät ist es? Es ist... Uhr
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- B1 Summary -->
+            <div id="summary-b1" class="summary-content">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-icon">⏰</div>
+                        <h3>الماضي (Perfekt)</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>التكوين:</strong> haben/sein + اسم المفعول
+                            </div>
+                            <div class="point">
+                                <strong>مثال:</strong> Ich habe gespielt (لعبت)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">🔄</div>
+                        <h3>الأفعال ذات الجزيئات</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>الجزيئات المنفصلة:</strong> aufstehen → Ich stehe auf
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">💬</div>
+                        <h3>الجمل الثانوية</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>مع "dass":</strong> الفعل يذهب إلى النهاية
+                            </div>
+                            <div class="point">
+                                Ich denke, dass er kommt.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercises Section -->
+    <section class="exercises-section">
+        <div class="exercises-container">
+            <div class="section-header-center">
+                <h2>🎯 تمارين تطبيقية</h2>
+                <p>اختبر معلوماتك مع هذه التمارين التفاعلية</p>
+            </div>
+
+            <div class="exercises-grid">
+                <!-- Exercise 1 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>التمرين 1: أكمل التحيات</h3>
+                        <span class="difficulty easy">سهل</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">أكمل بالتحية المناسبة:</p>
+                        <div class="exercise-question">
+                            <p>1. في الساعة 8 صباحاً: <strong>______</strong> Morgen!</p>
+                            <input type="text" class="exercise-input" id="ex1-1" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex1-1', 'Guten', 'fb1-1')">✓</button>
+                            <div class="mini-feedback" id="fb1-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. لقول وداعاً: <strong>______</strong>!</p>
+                            <input type="text" class="exercise-input" id="ex1-2" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex1-2', 'Tschüss', 'fb1-2')">✓</button>
+                            <div class="mini-feedback" id="fb1-2"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>3. في المساء: Guten <strong>______</strong>!</p>
+                            <input type="text" class="exercise-input" id="ex1-3" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex1-3', 'Abend', 'fb1-3')">✓</button>
+                            <div class="mini-feedback" id="fb1-3"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 2 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>التمرين 2: أدوات التعريف</h3>
+                        <span class="difficulty medium">متوسط</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">اختر أداة التعريف الصحيحة (der/die/das):</p>
+                        <div class="exercise-question">
+                            <p>1. <strong>______</strong> Mann (الرجل)</p>
+                            <select class="exercise-select" id="ex2-1">
+                                <option value="">اختر...</option>
+                                <option value="der">der</option>
+                                <option value="die">die</option>
+                                <option value="das">das</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex2-1', 'der', 'fb2-1')">✓</button>
+                            <div class="mini-feedback" id="fb2-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. <strong>______</strong> Frau (المرأة)</p>
+                            <select class="exercise-select" id="ex2-2">
+                                <option value="">اختر...</option>
+                                <option value="der">der</option>
+                                <option value="die">die</option>
+                                <option value="das">das</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex2-2', 'die', 'fb2-2')">✓</button>
+                            <div class="mini-feedback" id="fb2-2"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>3. <strong>______</strong> Kind (الطفل)</p>
+                            <select class="exercise-select" id="ex2-3">
+                                <option value="">اختر...</option>
+                                <option value="der">der</option>
+                                <option value="die">die</option>
+                                <option value="das">das</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex2-3', 'das', 'fb2-3')">✓</button>
+                            <div class="mini-feedback" id="fb2-3"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 3 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>التمرين 3: الترجمة</h3>
+                        <span class="difficulty hard">صعب</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">ترجم الجمل التالية إلى الألمانية:</p>
+                        <div class="exercise-question">
+                            <p>1. اسمي ماري.</p>
+                            <input type="text" class="exercise-input" id="ex3-1" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex3-1', 'Ich heiße Marie', 'fb3-1')">✓</button>
+                            <div class="mini-feedback" id="fb3-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. عمري 25 سنة.</p>
+                            <input type="text" class="exercise-input" id="ex3-2" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex3-2', 'Ich bin 25 Jahre alt', 'fb3-2')">✓</button>
+                            <div class="mini-feedback" id="fb3-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 4 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>التمرين 4: المفردات - العائلة</h3>
+                        <span class="difficulty easy">سهل</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">اربط الكلمة الألمانية بترجمتها:</p>
+                        <div class="exercise-question">
+                            <p>1. der Vater = ?</p>
+                            <select class="exercise-select" id="ex4-1">
+                                <option value="">اختر...</option>
+                                <option value="الأب">الأب</option>
+                                <option value="الأخ">الأخ</option>
+                                <option value="الجد">الجد</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex4-1', 'الأب', 'fb4-1')">✓</button>
+                            <div class="mini-feedback" id="fb4-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. die Schwester = ?</p>
+                            <select class="exercise-select" id="ex4-2">
+                                <option value="">اختر...</option>
+                                <option value="الأم">الأم</option>
+                                <option value="الأخت">الأخت</option>
+                                <option value="البنت">البنت</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex4-2', 'الأخت', 'fb4-2')">✓</button>
+                            <div class="mini-feedback" id="fb4-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 5 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>التمرين 5: الأرقام</h3>
+                        <span class="difficulty medium">متوسط</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">اكتب الرقم بالألمانية:</p>
+                        <div class="exercise-question">
+                            <p>1. 5 = ?</p>
+                            <input type="text" class="exercise-input" id="ex5-1" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex5-1', 'fünf', 'fb5-1')">✓</button>
+                            <div class="mini-feedback" id="fb5-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. 13 = ?</p>
+                            <input type="text" class="exercise-input" id="ex5-2" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex5-2', 'dreizehn', 'fb5-2')">✓</button>
+                            <div class="mini-feedback" id="fb5-2"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>3. 20 = ?</p>
+                            <input type="text" class="exercise-input" id="ex5-3" placeholder="إجابتك">
+                            <button class="check-btn" onclick="checkAnswer('ex5-3', 'zwanzig', 'fb5-3')">✓</button>
+                            <div class="mini-feedback" id="fb5-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>دورك لكتابة قصتك</h2>
+            <p>
+                إذا استطعت أنا تحقيق حلمي، يمكنك أنت أيضاً. ابدأ رحلتك اليوم 
+                ودعني أرشدك نحو نجاحك.
+            </p>
+            <a href="#" class="btn-primary">ابدأ رحلتي</a>
+        </div>
+    </section>
+    <section class="lessons-summary-section">
+        <div class="lessons-summary-container">
+            <div class="section-header-center">
+                <h2>📚 Résumés des Leçons</h2>
+                <p>Les points essentiels à retenir pour chaque niveau</p>
+            </div>
+
+            <div class="summary-tabs">
+                <button class="summary-tab active" onclick="showSummary('a1')">Niveau A1</button>
+                <button class="summary-tab" onclick="showSummary('a2')">Niveau A2</button>
+                <button class="summary-tab" onclick="showSummary('b1')">Niveau B1</button>
+            </div>
+
+            <!-- A1 Summary -->
+            <div id="summary-a1" class="summary-content active">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-icon">🤝</div>
+                        <h3>Leçon 1: Les Salutations</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Vocabulaire clé:</strong>
+                                <ul>
+                                    <li>Guten Morgen (Bonjour - matin)</li>
+                                    <li>Guten Tag (Bonjour)</li>
+                                    <li>Guten Abend (Bonsoir)</li>
+                                    <li>Tschüss (Au revoir)</li>
+                                    <li>Wie geht's? (Comment ça va?)</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>Point grammatical:</strong> Les salutations changent selon le moment de la journée.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">👋</div>
+                        <h3>Leçon 2: Se Présenter</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Expressions essentielles:</strong>
+                                <ul>
+                                    <li>Ich heiße... (Je m'appelle...)</li>
+                                    <li>Ich bin... Jahre alt (J'ai... ans)</li>
+                                    <li>Ich komme aus... (Je viens de...)</li>
+                                    <li>Ich wohne in... (J'habite à...)</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>Astuce:</strong> Le verbe "heißen" (s'appeler) est irrégulier: ich heiße, du heißt, er/sie heißt
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">🔢</div>
+                        <h3>Leçon 3: Les Nombres</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Nombres de base (1-20):</strong>
+                                <ul>
+                                    <li>1-10: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn</li>
+                                    <li>11-19: Se forme avec -zehn (elf, zwölf, dreizehn...)</li>
+                                    <li>20: zwanzig</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>Règle:</strong> Les dizaines se forment avec -zig (dreißig = 30, vierzig = 40)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">📘</div>
+                        <h3>Leçon 4: Les Articles</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Articles définis:</strong>
+                                <ul>
+                                    <li><span class="highlight-german">der</span> (masculin) - der Mann</li>
+                                    <li><span class="highlight-german">die</span> (féminin) - die Frau</li>
+                                    <li><span class="highlight-german">das</span> (neutre) - das Kind</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>Articles indéfinis:</strong> ein (m/n), eine (f)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">👨‍👩‍👧</div>
+                        <h3>Leçon 5: La Famille</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Membres de la famille:</strong>
+                                <ul>
+                                    <li>der Vater (père), die Mutter (mère)</li>
+                                    <li>der Bruder (frère), die Schwester (sœur)</li>
+                                    <li>die Großeltern (grands-parents)</li>
+                                </ul>
+                            </div>
+                            <div class="point">
+                                <strong>Note:</strong> En allemand, tous les noms commencent par une majuscule!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- A2 Summary -->
+            <div id="summary-a2" class="summary-content">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-icon">🗣️</div>
+                        <h3>Verbes au Présent</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Conjugaison régulière:</strong>
+                                <ul>
+                                    <li>ich -e, du -st, er/sie/es -t</li>
+                                    <li>wir -en, ihr -t, sie/Sie -en</li>
+                                    <li>Exemple: spielen → ich spiele, du spielst...</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">🎯</div>
+                        <h3>Les Cas (Nominatif/Accusatif)</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Nominatif (sujet):</strong> der/die/das
+                            </div>
+                            <div class="point">
+                                <strong>Accusatif (COD):</strong> den/die/das (seul le masculin change!)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">📅</div>
+                        <h3>Exprimer le Temps</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Jours:</strong> Montag, Dienstag, Mittwoch...
+                            </div>
+                            <div class="point">
+                                <strong>L'heure:</strong> Wie spät ist es? Es ist... Uhr
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- B1 Summary -->
+            <div id="summary-b1" class="summary-content">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-icon">⏰</div>
+                        <h3>Le Passé (Perfekt)</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Formation:</strong> haben/sein + participe passé
+                            </div>
+                            <div class="point">
+                                <strong>Exemple:</strong> Ich habe gespielt (J'ai joué)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">🔄</div>
+                        <h3>Verbes à Particule</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Particules séparables:</strong> aufstehen → Ich stehe auf
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-icon">💬</div>
+                        <h3>Subordonnées</h3>
+                        <div class="summary-points">
+                            <div class="point">
+                                <strong>Avec "dass":</strong> Le verbe va à la fin
+                            </div>
+                            <div class="point">
+                                Ich denke, dass er kommt.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercises Section -->
+    <section class="exercises-section">
+        <div class="exercises-container">
+            <div class="section-header-center">
+                <h2>🎯 Exercices Pratiques</h2>
+                <p>Testez vos connaissances avec ces exercices interactifs</p>
+            </div>
+
+            <div class="exercises-grid">
+                <!-- Exercise 1 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>Exercice 1: Compléter les Salutations</h3>
+                        <span class="difficulty easy">Facile</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">Complétez avec la bonne salutation:</p>
+                        <div class="exercise-question">
+                            <p>1. À 8h du matin: <strong>______</strong> Morgen!</p>
+                            <input type="text" class="exercise-input" id="ex1-1" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex1-1', 'Guten', 'fb1-1')">✓</button>
+                            <div class="mini-feedback" id="fb1-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. Pour dire au revoir: <strong>______</strong>!</p>
+                            <input type="text" class="exercise-input" id="ex1-2" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex1-2', 'Tschüss', 'fb1-2')">✓</button>
+                            <div class="mini-feedback" id="fb1-2"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>3. Le soir: Guten <strong>______</strong>!</p>
+                            <input type="text" class="exercise-input" id="ex1-3" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex1-3', 'Abend', 'fb1-3')">✓</button>
+                            <div class="mini-feedback" id="fb1-3"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 2 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>Exercice 2: Les Articles</h3>
+                        <span class="difficulty medium">Moyen</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">Choisissez le bon article (der/die/das):</p>
+                        <div class="exercise-question">
+                            <p>1. <strong>______</strong> Mann (l'homme)</p>
+                            <select class="exercise-select" id="ex2-1">
+                                <option value="">Choisir...</option>
+                                <option value="der">der</option>
+                                <option value="die">die</option>
+                                <option value="das">das</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex2-1', 'der', 'fb2-1')">✓</button>
+                            <div class="mini-feedback" id="fb2-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. <strong>______</strong> Frau (la femme)</p>
+                            <select class="exercise-select" id="ex2-2">
+                                <option value="">Choisir...</option>
+                                <option value="der">der</option>
+                                <option value="die">die</option>
+                                <option value="das">das</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex2-2', 'die', 'fb2-2')">✓</button>
+                            <div class="mini-feedback" id="fb2-2"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>3. <strong>______</strong> Kind (l'enfant)</p>
+                            <select class="exercise-select" id="ex2-3">
+                                <option value="">Choisir...</option>
+                                <option value="der">der</option>
+                                <option value="die">die</option>
+                                <option value="das">das</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex2-3', 'das', 'fb2-3')">✓</button>
+                            <div class="mini-feedback" id="fb2-3"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 3 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>Exercice 3: Traduction</h3>
+                        <span class="difficulty hard">Difficile</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">Traduisez les phrases suivantes en allemand:</p>
+                        <div class="exercise-question">
+                            <p>1. Je m'appelle Marie.</p>
+                            <input type="text" class="exercise-input" id="ex3-1" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex3-1', 'Ich heiße Marie', 'fb3-1')">✓</button>
+                            <div class="mini-feedback" id="fb3-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. J'ai 25 ans.</p>
+                            <input type="text" class="exercise-input" id="ex3-2" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex3-2', 'Ich bin 25 Jahre alt', 'fb3-2')">✓</button>
+                            <div class="mini-feedback" id="fb3-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 4 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>Exercice 4: Vocabulaire - La Famille</h3>
+                        <span class="difficulty easy">Facile</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">Associez le mot allemand à sa traduction:</p>
+                        <div class="exercise-question">
+                            <p>1. der Vater = ?</p>
+                            <select class="exercise-select" id="ex4-1">
+                                <option value="">Choisir...</option>
+                                <option value="père">le père</option>
+                                <option value="frère">le frère</option>
+                                <option value="grand-père">le grand-père</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex4-1', 'père', 'fb4-1')">✓</button>
+                            <div class="mini-feedback" id="fb4-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. die Schwester = ?</p>
+                            <select class="exercise-select" id="ex4-2">
+                                <option value="">Choisir...</option>
+                                <option value="mère">la mère</option>
+                                <option value="sœur">la sœur</option>
+                                <option value="fille">la fille</option>
+                            </select>
+                            <button class="check-btn" onclick="checkSelect('ex4-2', 'sœur', 'fb4-2')">✓</button>
+                            <div class="mini-feedback" id="fb4-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercise 5 -->
+                <div class="exercise-block">
+                    <div class="exercise-header-block">
+                        <h3>Exercice 5: Les Nombres</h3>
+                        <span class="difficulty medium">Moyen</span>
+                    </div>
+                    <div class="exercise-body">
+                        <p class="exercise-instruction">Écrivez le nombre en allemand:</p>
+                        <div class="exercise-question">
+                            <p>1. 5 = ?</p>
+                            <input type="text" class="exercise-input" id="ex5-1" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex5-1', 'fünf', 'fb5-1')">✓</button>
+                            <div class="mini-feedback" id="fb5-1"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>2. 13 = ?</p>
+                            <input type="text" class="exercise-input" id="ex5-2" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex5-2', 'dreizehn', 'fb5-2')">✓</button>
+                            <div class="mini-feedback" id="fb5-2"></div>
+                        </div>
+                        <div class="exercise-question">
+                            <p>3. 20 = ?</p>
+                            <input type="text" class="exercise-input" id="ex5-3" placeholder="Votre réponse">
+                            <button class="check-btn" onclick="checkAnswer('ex5-3', 'zwanzig', 'fb5-3')">✓</button>
+                            <div class="mini-feedback" id="fb5-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Votre Tour d'Écrire Votre Histoire</h2>
+            <p>
+                Si j'ai pu réaliser mon rêve, vous le pouvez aussi. Commencez votre voyage aujourd'hui 
+                et laissez-moi vous guider vers votre réussite.
+            </p>
+            <a href="#" class="btn-primary">Commencer Mon Parcours</a>
+        </div>
+    </section>
+
+    <script>
+        // Summary tabs switching
+        function showSummary(level) {
+            const contents = document.querySelectorAll('.summary-content');
+            const tabs = document.querySelectorAll('.summary-tab');
+            
+            contents.forEach(content => content.classList.remove('active'));
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            document.getElementById(`summary-${level}`).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Check text answer
+        function checkAnswer(inputId, correctAnswer, feedbackId) {
+            const input = document.getElementById(inputId);
+            const feedback = document.getElementById(feedbackId);
+            const userAnswer = input.value.trim().toLowerCase();
+            const correct = correctAnswer.toLowerCase();
+            
+            if (userAnswer === correct) {
+                feedback.className = 'mini-feedback correct show';
+                feedback.textContent = '✓ Correct ! Excellente réponse !';
+                input.style.borderColor = 'var(--success)';
+            } else {
+                feedback.className = 'mini-feedback incorrect show';
+                feedback.textContent = `✗ Incorrect. La bonne réponse est: ${correctAnswer}`;
+                input.style.borderColor = '#e74c3c';
+            }
+        }
+
+        // Check select answer
+        function checkSelect(selectId, correctAnswer, feedbackId) {
+            const select = document.getElementById(selectId);
+            const feedback = document.getElementById(feedbackId);
+            const userAnswer = select.value;
+            
+            if (userAnswer === correctAnswer) {
+                feedback.className = 'mini-feedback correct show';
+                feedback.textContent = '✓ Parfait ! C\'est la bonne réponse !';
+                select.style.borderColor = 'var(--success)';
+            } else {
+                feedback.className = 'mini-feedback incorrect show';
+                feedback.textContent = `✗ Non. La bonne réponse est: ${correctAnswer}`;
+                select.style.borderColor = '#e74c3c';
+            }
+        }
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe timeline items
+        document.querySelectorAll('.timeline-item').forEach((item, index) => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(30px)';
+            item.style.transition = `all 0.6s ease ${index * 0.1}s`;
+            observer.observe(item);
+        });
+
+        // Observe value cards
+        document.querySelectorAll('.value-card').forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = `all 0.6s ease ${index * 0.1}s`;
+            observer.observe(card);
+        });
+
+        // Observe summary cards
+        document.querySelectorAll('.summary-card').forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = `all 0.6s ease ${index * 0.1}s`;
+            observer.observe(card);
+        });
+
+        // Observe exercise blocks
+        document.querySelectorAll('.exercise-block').forEach((block, index) => {
+            block.style.opacity = '0';
+            block.style.transform = 'translateY(30px)';
+            block.style.transition = `all 0.6s ease ${index * 0.1}s`;
+            observer.observe(block);
+        });
+
+        // Animate stats on scroll
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const stats = entry.target.querySelectorAll('.stat-number');
+                    stats.forEach(stat => {
+                        const target = stat.textContent;
+                        animateNumber(stat, target);
+                    });
+                }
+            });
+        }, { threshold: 0.5 });
+
+        statsObserver.observe(document.querySelector('.stats-grid'));
+
+        function animateNumber(element, target) {
+            const isPercent = target.includes('%');
+            const isRating = target.includes('/');
+            const cleanTarget = parseFloat(target.replace(/[^\d.]/g, ''));
+            
+            let current = 0;
+            const increment = cleanTarget / 50;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= cleanTarget) {
+                    element.textContent = target;
+                    clearInterval(timer);
+                } else {
+                    if (isPercent) {
+                        element.textContent = Math.floor(current) + '%';
+                    } else if (isRating) {
+                        element.textContent = current.toFixed(1) + '/5';
+                    } else {
+                        element.textContent = Math.floor(current) + '+';
+                    }
+                }
+            }, 30);
+        }
+    </script>
+</body>
+</html>
